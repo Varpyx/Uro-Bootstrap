@@ -4,298 +4,309 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Michal Poncza - Portfolio</title>
-    
+    <meta name="description" content="Michal Poncza, student informatiky. Technologie, projekty a kontakt.">
+
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+    <link href="https://cdn.jsdelivr.net/npm/@fontsource-variable/onest@5.3.2/wght.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/@fontsource-variable/jetbrains-mono@5.3.1/wght.css" rel="stylesheet">
     <link href="style.css" rel="stylesheet">
-    <link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css" />
 </head>
 
-<body class="bg-light-mode">
+<body class="theme-dark">
 
-    <nav id="side-dots" class="dot-nav d-none d-md-flex">
-        <a class="dot-link" href="#o-mne" data-section="o-mne"></a>
-        <a class="dot-link" href="#technologie" data-section="technologie"></a>
-        <a class="dot-link" href="#projekty" data-section="projekty"></a>
-        <a class="dot-link" href="#kontakt" data-section="kontakt"></a>
+    <!-- Tečková navigace vpravo -->
+    <nav id="side-dots" class="dot-nav d-none d-md-flex" aria-label="Sekce">
+        <a class="dot-link" href="#o-mne" data-section="o-mne"><span>O mně</span></a>
+        <a class="dot-link" href="#technologie" data-section="technologie"><span>Technologie</span></a>
+        <a class="dot-link" href="#projekty" data-section="projekty"><span>Projekty</span></a>
+        <a class="dot-link" href="#kontakt" data-section="kontakt"><span>Kontakt</span></a>
+        <a class="dot-link" href="#hra" data-section="hra"><span>Minihra</span></a>
     </nav>
-    
-    <nav class="navbar navbar-expand-lg navbar-light bg-light fixed-top shadow-sm" id="mainNav">
-        <div class="container">
-            <a class="navbar-brand fw-bold" href="#o-mne">Michal Poncza - Portfolio</a>
-            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
-                <span class="navbar-toggler-icon"></span>
+
+    <!-- Plovoucí navigace -->
+    <nav class="navbar navbar-expand-lg fixed-top" id="mainNav">
+        <div class="container nav-pill">
+            <a class="navbar-brand" href="#o-mne"><span class="brand-mark">MP</span>Michal Poncza</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Otevřít menu">
+                <span class="toggler-line"></span><span class="toggler-line"></span>
             </button>
-            
             <div class="collapse navbar-collapse" id="navbarNav">
                 <ul class="navbar-nav ms-auto">
                     <li class="nav-item"><a class="nav-link" href="#o-mne">O mně</a></li>
                     <li class="nav-item"><a class="nav-link" href="#technologie">Technologie</a></li>
                     <li class="nav-item"><a class="nav-link" href="#projekty">Projekty</a></li>
                     <li class="nav-item"><a class="nav-link" href="#kontakt">Kontakt</a></li>
+                    <li class="nav-item"><a class="nav-link nav-cta" href="#hra">Minihra</a></li>
                 </ul>
             </div>
         </div>
     </nav>
 
-    <section id="o-mne" data-bg="light" class="pt-5">
-        <div class="container mt-5">
-            <div class="row align-items-center">
-                
+    <!-- ============ O MNĚ ============ -->
+    <section id="o-mne" data-bg="dark" class="hero">
+        <div class="hero-glow" aria-hidden="true"></div>
+        <div class="container">
+            <div class="row align-items-center g-5">
                 <div class="col-lg-6 reveal">
-                    <span class="text-primary fw-bold text-uppercase tracking-wide">Vítejte na mém webu</span>
-                    
-                    <h1 class="display-4 fw-bold mt-2">
-                        Ahoj, já jsem <br>
-                        <span class="text-primary" id="typewriter"></span><span class="cursor"></span>
+                    <span class="badge-open"><span class="pulse"></span>Otevřený novým projektům</span>
+
+                    <h1 class="hero-title">
+                        Ahoj, já jsem<br>
+                        <span class="accent" id="typewriter"></span><span class="cursor" aria-hidden="true"></span>
                     </h1>
-                    
-                    <p class="lead text-muted mt-3 mb-4">
-                        Jsem nadšený student Informatiky, který rád vyvíjí software, co dáva smysl. Tohle je moje první stránka vytvořená pomocí Bootstrapu, kde najdete mé dovednosti a projekty. V případě zájmu mě neváhejte kontaktovat!
+
+                    <p class="hero-lead">
+                        Jsem student informatiky a rád píšu software, který dává smysl. Na tomhle webu najdete technologie, se kterými pracuju, a projekty, na kterých jsem dělal.
                     </p>
-                    <a href="#projekty" class="btn btn-primary btn-lg shadow">Ukázat mé práce</a>
-                    <a href="#kontakt" class="btn btn-outline-secondary btn-lg ms-2">Napište mi</a>
+                    <div class="hero-actions">
+                        <a href="#projekty" class="btn btn-accent btn-lg">Ukázat mé práce</a>
+                        <a href="#kontakt" class="btn btn-ghost btn-lg">Napište mi</a>
+                    </div>
                 </div>
 
-                <div class="col-lg-6 text-center mt-5 mt-lg-0 reveal">
-                <div class="profile-pic-wrapper mx-auto shadow-lg rounded-circle overflow-hidden">
-                    <img src="brno_lol.jpg" alt="Moje fotka">
+                <div class="col-lg-6 reveal">
+                    <!-- Místo fotky: okno editoru, které se samo dopíše -->
+                    <div class="code-window" aria-label="Ukázka kódu: třída Michal se studiem, městem a jazyky">
+                        <div class="code-bar">
+                            <span class="code-dots"><i></i><i></i><i></i></span>
+                            <span class="code-file">michal.py</span>
+                        </div>
+                        <pre class="code-body" aria-hidden="true"><code id="code-typed"></code><span class="code-caret"></span></pre>
+                    </div>
                 </div>
-            </div>
-
             </div>
         </div>
+        <a href="#technologie" class="scroll-hint" aria-label="Posunout na technologie"><span></span></a>
     </section>
 
+    <!-- ============ TECHNOLOGIE ============ -->
     <section id="technologie" data-bg="dark">
-        <div class="container mt-5">
-            <div class="text-center mb-5 reveal">
-                <h2 class="display-5 fw-bold scroll-type" data-text="Moje Technologie"></h2>
-                <div class="mt-2" style="height: 3px; width: 60px; background-color: #0d6efd; margin: 0 auto;"></div>
+        <div class="container">
+            <div class="section-head reveal">
+                <h2 class="scroll-type" data-text="Moje technologie">Moje technologie</h2>
+                <p>Odhad, jak dobře jednotlivé věci ovládám.</p>
             </div>
 
             <div class="row g-4">
-                <div class="col-md-6 reveal">
-                    <div class="tech-card hover-lift">
-                        <div class="d-flex justify-content-between mb-2">
-                            <div class="d-flex align-items-center gap-2">
-                                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" alt="Python" style="width: 24px; height: 24px;">
-                                <span class="fw-bold">Python</span>
-                            </div>
-                            <span>75%</span>
+                <div class="col-md-6 col-lg-4 reveal">
+                    <div class="tech-card" data-level="75">
+                        <div class="tech-top">
+                            <span class="tech-icon"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" alt=""></span>
+                            <span class="tech-name">Python</span>
+                            <span class="tech-pct">0 %</span>
                         </div>
-                        <div class="progress" style="height: 8px;">
-                            <div class="progress-bar bg-primary" role="progressbar" style="width: 75%;"></div>
-                        </div>
+                        <div class="tech-bar" role="progressbar" aria-label="Python" aria-valuenow="75" aria-valuemin="0" aria-valuemax="100"><span></span></div>
                     </div>
                 </div>
-
-                <div class="col-md-6 reveal">
-                    <div class="tech-card hover-lift">
-                        <div class="d-flex justify-content-between mb-2">
-                            <div class="d-flex align-items-center gap-2">
-                                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/cplusplus/cplusplus-original.svg" alt="C/C++" style="width: 24px; height: 24px;">
-                                <span class="fw-bold">C/C++</span>
-                            </div>
-                            <span>70%</span>
+                <div class="col-md-6 col-lg-4 reveal">
+                    <div class="tech-card" data-level="70">
+                        <div class="tech-top">
+                            <span class="tech-icon"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/cplusplus/cplusplus-original.svg" alt=""></span>
+                            <span class="tech-name">C/C++</span>
+                            <span class="tech-pct">0 %</span>
                         </div>
-                        <div class="progress" style="height: 8px;">
-                            <div class="progress-bar bg-info" role="progressbar" style="width: 70%;"></div>
-                        </div>
+                        <div class="tech-bar" role="progressbar" aria-label="C/C++" aria-valuenow="70" aria-valuemin="0" aria-valuemax="100"><span></span></div>
                     </div>
                 </div>
-
-                <div class="col-md-6 reveal">
-                    <div class="tech-card hover-lift">
-                        <div class="d-flex justify-content-between mb-2">
-                           <div class="d-flex align-items-center gap-2">
-                                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg" alt="Java" style="width: 24px; height: 24px;">
-                                <span class="fw-bold">Java</span>
-                            </div>
-                            <span>60%</span>
+                <div class="col-md-6 col-lg-4 reveal">
+                    <div class="tech-card" data-level="60">
+                        <div class="tech-top">
+                            <span class="tech-icon"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg" alt=""></span>
+                            <span class="tech-name">Java</span>
+                            <span class="tech-pct">0 %</span>
                         </div>
-                        <div class="progress" style="height: 8px;">
-                            <div class="progress-bar bg-warning" role="progressbar" style="width: 60%;"></div>
-                        </div>
+                        <div class="tech-bar" role="progressbar" aria-label="Java" aria-valuenow="60" aria-valuemin="0" aria-valuemax="100"><span></span></div>
                     </div>
                 </div>
-
-                <div class="col-md-6 reveal">
-                    <div class="tech-card hover-lift">
-                        <div class="d-flex justify-content-between mb-2">
-                            <div class="d-flex align-items-center gap-2">
-                                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" alt="Git" style="width: 24px; height: 24px;">
-                                <span class="fw-bold">Git</span>
-                            </div>
-                            <span>75%</span>
+                <div class="col-md-6 col-lg-4 reveal">
+                    <div class="tech-card" data-level="75">
+                        <div class="tech-top">
+                            <span class="tech-icon"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" alt=""></span>
+                            <span class="tech-name">Git</span>
+                            <span class="tech-pct">0 %</span>
                         </div>
-                        <div class="progress" style="height: 8px;">
-                            <div class="progress-bar bg-success" role="progressbar" style="width: 75%;"></div>
-                        </div>
+                        <div class="tech-bar" role="progressbar" aria-label="Git" aria-valuenow="75" aria-valuemin="0" aria-valuemax="100"><span></span></div>
                     </div>
                 </div>
-
-                <div class="col-md-6 reveal">
-                    <div class="tech-card hover-lift">
-                        <div class="d-flex justify-content-between mb-2">
-                            <div class="d-flex align-items-center gap-2">
-                                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/oracle/oracle-original.svg" alt="Databases (Oracle)" style="width: 24px; height: 24px;">
-                                <span class="fw-bold">Databases (Oracle)</span>
-                            </div>
-                            <span>60%</span>
+                <div class="col-md-6 col-lg-4 reveal">
+                    <div class="tech-card" data-level="60">
+                        <div class="tech-top">
+                            <span class="tech-icon tech-icon-light"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/oracle/oracle-original.svg" alt=""></span>
+                            <span class="tech-name">Databáze (Oracle)</span>
+                            <span class="tech-pct">0 %</span>
                         </div>
-                        <div class="progress" style="height: 8px;">
-                            <div class="progress-bar bg-success" role="progressbar" style="width: 60%;"></div>
-                        </div>
+                        <div class="tech-bar" role="progressbar" aria-label="Databáze (Oracle)" aria-valuenow="60" aria-valuemin="0" aria-valuemax="100"><span></span></div>
                     </div>
                 </div>
-
-                <div class="col-md-6 reveal">
-                    <div class="tech-card hover-lift">
-                        <div class="d-flex justify-content-between mb-2">
-                            
-                            <div class="d-flex align-items-center gap-2">
-                                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/figma/figma-original.svg" alt="Ui/Ux design" style="width: 24px; height: 24px;">
-                                <span class="fw-bold">UI/UX design</span>
-                            </div>
-
-                            <span>55%</span>
-                            
+                <div class="col-md-6 col-lg-4 reveal">
+                    <div class="tech-card" data-level="55">
+                        <div class="tech-top">
+                            <span class="tech-icon"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/figma/figma-original.svg" alt=""></span>
+                            <span class="tech-name">UI/UX design</span>
+                            <span class="tech-pct">0 %</span>
                         </div>
-                        <div class="progress" style="height: 8px;">
-                            <div class="progress-bar bg-success" role="progressbar" style="width: 55%;"></div>
-                        </div>
+                        <div class="tech-bar" role="progressbar" aria-label="UI/UX design" aria-valuenow="55" aria-valuemin="0" aria-valuemax="100"><span></span></div>
                     </div>
                 </div>
             </div>
         </div>
     </section>
 
-    <section id="projekty" data-bg="light" class="py-5">
-        <div class="container mt-5">
-            
-            <div class="text-center mb-5 reveal">
-                <h2 class="display-5 fw-bold scroll-type" data-text="Ukázkové Projekty"></h2>
-                <div class="mt-2" style="height: 3px; width: 60px; background-color: #0d6efd; margin: 0 auto;"></div>
+    <!-- ============ PROJEKTY ============ -->
+    <section id="projekty" data-bg="dark">
+        <div class="container">
+            <div class="section-head reveal">
+                <h2 class="scroll-type" data-text="Ukázkové projekty">Ukázkové projekty</h2>
+                <p>Na čem jsem pracoval ve škole i mimo ni.</p>
             </div>
 
-            <div class="row g-4 mt-4">
-                
-                <div class="col-md-4 reveal">
-                    <div class="card h-100 border-0 shadow hover-lift rounded-4 overflow-hidden">
-                        <img src="https://picsum.photos/id/119/600/400" class="card-img-top" alt="Náhled projektu 1">
-                        
-                        <div class="card-body d-flex flex-column p-4">
-                            <h5 class="card-title fw-bold">Osobní Portfolio</h5>
-                            <p class="card-text text-muted mb-4">
-                                Moderní responzivní web vytvořený pomocí HTML, CSS a Bootstrap 5. Obsahuje dynamické animace a tmavý režim.
-                            </p>
-                            <a href="https://github.com/Varpyx/Uro-Bootstrap.git" target="_blank" class="btn btn-dark mt-auto rounded-pill fw-bold">
-                                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original.svg" alt="GitHub" style="width: 20px; margin-right: 8px; filter: invert(1);">
-                                Zobrazit na GitHubu
-                            </a>
+            <div class="row g-4">
+                <div class="col-md-6 col-lg-4 reveal">
+                    <article class="project-card">
+                        <div class="project-cover cover-web" aria-hidden="true">
+                            <span class="cover-code">&lt;/&gt;</span>
                         </div>
-                    </div>
+                        <div class="project-body">
+                            <h3>Osobní portfolio</h3>
+                            <p>Responzivní web v&nbsp;HTML, CSS a&nbsp;Bootstrapu&nbsp;5 s&nbsp;animacemi a&nbsp;přepínáním světlého a&nbsp;tmavého pozadí podle sekce.</p>
+                            <ul class="tags"><li>HTML</li><li>CSS</li><li>Bootstrap 5</li><li>JavaScript</li></ul>
+                            <a href="https://github.com/Varpyx/Uro-Bootstrap" target="_blank" rel="noopener" class="btn-gh">Zobrazit na GitHubu</a>
+                        </div>
+                    </article>
                 </div>
 
-                <div class="col-md-4 reveal">
-                    <div class="card h-100 border-0 shadow hover-lift rounded-4 overflow-hidden">
-                        <img src="https://picsum.photos/id/1/600/400" class="card-img-top" alt="Náhled projektu 2">
-                        
-                        <div class="card-body d-flex flex-column p-4">
-                            <h5 class="card-title fw-bold">S3 storage like project</h5>
-                            <p class="card-text text-muted mb-4">
-                                Aplikace vytvořená v rámci předmětu SKJ.
-                                <br><br>
-                                Celý projekt je napsaný s pomocí AI a dvou kolegů.
-                            </p>
-                            <a href="https://github.com/Varpyx/SKJ_project.git" target="_blank" class="btn btn-dark mt-auto rounded-pill fw-bold">
-                                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original.svg" alt="GitHub" style="width: 20px; margin-right: 8px; filter: invert(1);">
-                                Zobrazit na GitHubu
-                            </a>
+                <div class="col-md-6 col-lg-4 reveal">
+                    <article class="project-card">
+                        <div class="project-cover cover-s3" aria-hidden="true">
+                            <span class="cover-files"><i></i><i></i><i></i><i></i><i></i><i></i></span>
                         </div>
-                    </div>
+                        <div class="project-body">
+                            <h3>Úložiště ve stylu S3</h3>
+                            <p>Úložiště souborů po vzoru Amazon S3 z&nbsp;předmětu SKJ. Psali jsme ho ve třech a&nbsp;s&nbsp;pomocí AI: REST API, broker zpráv přes WebSockety a&nbsp;uzel, který soubory ukládá do svazků.</p>
+                            <ul class="tags"><li>Python</li><li>FastAPI</li><li>SQLAlchemy</li><li>WebSockety</li></ul>
+                            <a href="https://github.com/Varpyx/SKJ_project" target="_blank" rel="noopener" class="btn-gh">Zobrazit na GitHubu</a>
+                        </div>
+                    </article>
                 </div>
 
-                <div class="col-md-4 reveal">
-                    <div class="card h-100 border-0 shadow hover-lift rounded-4 overflow-hidden">
-                        <img src="https://picsum.photos/id/36/600/400" class="card-img-top" alt="Náhled projektu 3">
-                        
-                        <div class="card-body d-flex flex-column p-4">
-                            <h5 class="card-title fw-bold">Exercise Recognition</h5>
-                            <p class="card-text text-muted mb-4">
-                                Projekt zaměřený na detekci a rozpoznávání cviků. 
-                                <br><br>
-                                Program rozpozná cviky, kontroluje správnost provedení a počítá opakování.
-                            </p>
-                            <a href="https://github.com/Varpyx/Exercise_recognition.git" target="_blank" class="btn btn-dark mt-auto rounded-pill fw-bold">
-                                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original.svg" alt="GitHub" style="width: 20px; margin-right: 8px; filter: invert(1);">
-                                Zobrazit na GitHubu
-                            </a>
+                <div class="col-md-6 col-lg-4 reveal">
+                    <article class="project-card">
+                        <div class="project-cover cover-pose" aria-hidden="true">
+                            <svg viewBox="0 0 120 120"><path d="M60 30 L60 66 M60 42 L40 56 M60 42 L82 50 M60 66 L46 92 M60 66 L76 90"/><circle cx="60" cy="20" r="9"/><circle cx="60" cy="42" r="3.5"/><circle cx="40" cy="56" r="3.5"/><circle cx="82" cy="50" r="3.5"/><circle cx="60" cy="66" r="3.5"/><circle cx="46" cy="92" r="3.5"/><circle cx="76" cy="90" r="3.5"/></svg>
+                            <span class="cover-count">12 opakování</span>
                         </div>
-                    </div>
+                        <div class="project-body">
+                            <h3>Exercise Recognition</h3>
+                            <p>Program rozpozná cvik, kontroluje správnost provedení a&nbsp;počítá opakování.</p>
+                            <ul class="tags"><li>Python</li><li>Počítačové vidění</li></ul>
+                            <a href="https://github.com/Varpyx/Exercise_recognition" target="_blank" rel="noopener" class="btn-gh">Zobrazit na GitHubu</a>
+                        </div>
+                    </article>
                 </div>
-
             </div>
         </div>
     </section>
 
-    <section id="kontakt" data-bg="dark" class="py-5">
-        <div class="container mt-5">
-            
-            <div class="text-center mb-5 reveal">
-                <h2 class="display-5 fw-bold scroll-type" data-text="Napište mi"></h2>
-                <div class="mt-2" style="height: 3px; width: 60px; background-color: #0d6efd; margin: 0 auto;"></div>
+    <!-- ============ KONTAKT ============ -->
+    <section id="kontakt" data-bg="dark">
+        <div class="container">
+            <div class="section-head reveal">
+                <h2 class="scroll-type" data-text="Napište mi">Napište mi</h2>
             </div>
 
-            <div class="row g-5 mt-4 justify-content-between">
-                
+            <div class="row g-5 justify-content-between">
                 <div class="col-lg-5 reveal">
-                    <h3 class="fw-bold mb-4">Pojďme něco vytvořit!</h3>
-                    <p class="text-white-60 mb-4 lead">
-                        Hledáte někoho na vytvoření webu, nebo jiné projekty? Neváhejte se mi ozvat. Jsem otevřený novým výzvám.
-                    </p>
-                    
-                    <ul class="list-unstyled mt-5">
-                        <li class="mb-4 d-flex align-items-center gap-3">
-                            <div class="bg-primary bg-opacity-10 text-primary rounded-circle d-flex justify-content-center align-items-center" style="width: 50px; height: 50px; font-size: 1.5rem;">
-                                📧
-                            </div>
-                            <span class="fs-5">prihlasmetam@seznam.cz</span>
+                    <h3 class="contact-title">Pojďme něco vytvořit</h3>
+                    <p class="contact-lead">Hledáte někoho na vytvoření webu nebo na jiný projekt? Ozvěte se, rád se pustím do něčeho nového.</p>
+
+                    <ul class="contact-list">
+                        <li>
+                            <span class="contact-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="M4 7l8 6 8-6"/></svg></span>
+                            <span>
+                                <small>E-mail</small>
+                                <a href="mailto:prihlasmetam@seznam.cz">prihlasmetam@seznam.cz</a>
+                            </span>
+                            <button class="btn-copy" type="button" data-copy="prihlasmetam@seznam.cz">Kopírovat</button>
                         </li>
-                        <li class="mb-4 d-flex align-items-center gap-3">
-                            <div class="bg-primary bg-opacity-10 text-primary rounded-circle d-flex justify-content-center align-items-center" style="width: 50px; height: 50px; font-size: 1.5rem;">
-                                📍
-                            </div>
-                            <span class="fs-5">Ostrava, Česká republika</span>
+                        <li>
+                            <span class="contact-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg></span>
+                            <span>
+                                <small>Místo</small>
+                                Ostrava, Česká republika
+                            </span>
                         </li>
                     </ul>
                 </div>
 
-                <div class="col-lg-6 reveal" data-bs-theme="dark">
-                    <form action="https://formspree.io/f/TVOJE_ID_ZDE" method="POST" class="p-4 p-md-5 rounded-4 shadow-lg border border-secondary border-opacity-25" style="background-color: #1e1e24;">
-                        
-                        <div class="form-floating mb-4">
-                            <input type="text" class="form-control" id="nameInput" name="name" placeholder="Jan Novák" required>
-                            <label for="nameInput" class="text-muted">Vaše jméno</label>
+                <div class="col-lg-6 reveal">
+                    <!-- Formspree: nahraď TVOJE_ID_ZDE svým ID. Bez něj se otevře e-mailový program. -->
+                    <form action="https://formspree.io/f/TVOJE_ID_ZDE" method="POST" class="contact-form" novalidate data-bs-theme="dark">
+                        <div class="form-floating mb-3">
+                            <input type="text" class="form-control" id="nameInput" name="name" placeholder="Jan Novák" autocomplete="name" required>
+                            <label for="nameInput">Vaše jméno</label>
                         </div>
-                        
-                        <div class="form-floating mb-4">
-                            <input type="email" class="form-control" id="emailInput" name="email" placeholder="name@example.com" required>
-                            <label for="emailInput" class="text-muted">E-mailová adresa</label>
+                        <div class="form-floating mb-3">
+                            <input type="email" class="form-control" id="emailInput" name="email" placeholder="name@example.com" autocomplete="email" required>
+                            <label for="emailInput">E-mailová adresa</label>
                         </div>
-
                         <div class="form-floating mb-4">
-                            <textarea class="form-control" placeholder="Napište mi zprávu" id="messageInput" name="message" style="height: 150px" required></textarea>
-                            <label for="messageInput" class="text-muted">Vaše zpráva</label>
+                            <textarea class="form-control" placeholder="Zpráva" id="messageInput" name="message" style="height: 160px" required></textarea>
+                            <label for="messageInput">Vaše zpráva</label>
                         </div>
-
-                        <button type="submit" class="btn btn-primary btn-lg w-100 rounded-pill fw-bold hover-lift">
-                            Odeslat zprávu
-                        </button>
+                        <button type="submit" class="btn btn-accent btn-lg w-100">Odeslat zprávu</button>
+                        <p class="form-status" role="status" aria-live="polite"></p>
                     </form>
                 </div>
-
             </div>
+
+        </div>
+    </section>
+
+    <!-- ============ MINIHRA ============ -->
+    <section id="hra" data-bg="dark">
+        <div class="container">
+            <div class="section-head reveal">
+                <h2 class="scroll-type" data-text="Chyť bug">Chyť bug</h2>
+                <p>V kódu se rojí bugy. Máš 30 sekund, abys jich rozmáčkl co nejvíc.</p>
+            </div>
+
+            <div class="row g-4 align-items-start">
+                <div class="col-lg-8 reveal">
+                    <div class="game-window">
+                        <div class="code-bar">
+                            <span class="code-dots"><i></i><i></i><i></i></span>
+                            <span class="code-file">main.py</span>
+                            <span class="game-score">čas <b data-time>30</b> s</span>
+                        </div>
+                        <div class="game-stage">
+                            <pre class="game-code" aria-hidden="true"></pre>
+                            <canvas id="game" aria-label="Herní plocha s kódem, po kterém lezou bugy" role="img"></canvas>
+                            <div class="game-overlay" data-overlay>
+                                <p class="game-msg" data-msg>Klikej na bugy, než utečou z obrazovky.</p>
+                                <button class="btn btn-accent" type="button" data-start>Hrát</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-4 reveal">
+                    <div class="game-stats">
+                        <div><small>Skóre</small><strong data-score>0</strong></div>
+                        <div><small>Nejlepší</small><strong data-best>0</strong></div>
+                        <div><small>Série</small><strong data-combo>×1</strong></div>
+                    </div>
+                    <ul class="game-legend">
+                        <li><span class="lg lg-bug"></span><span><b>Bug</b> 1 bod</span></li>
+                        <li><span class="lg lg-gold"></span><span><b>Zlatý bug</b> 5 bodů, je rychlý</span></li>
+                        <li><span class="lg lg-feature">✓</span><span><b>Feature</b> neklikat, minus 3 body</span></li>
+                        <li><span class="lg lg-combo">×2</span><span>Pět zásahů v řadě zdvojnásobí body. Minutí sérii zruší.</span></li>
+                    </ul>
+                </div>
+            </div>
+            <footer class="site-footer">
+                <span>© 2026 Michal Poncza</span>
+                <a href="https://github.com/Varpyx" target="_blank" rel="noopener">GitHub</a>
+            </footer>
         </div>
     </section>
 
